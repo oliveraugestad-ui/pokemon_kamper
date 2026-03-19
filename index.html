@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <title>Pokemon Battler</title>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div class="container">
+  <h1>Pokémon Battle ⚔️</h1>
+
+  <input type="text" id="poke1" placeholder="Pokemon 1">
+  <input type="text" id="poke2" placeholder="Pokemon 2">
+
+  <button onclick="startBattle()">Start kamp</button>
+
+  <div class="battle">
+    <div class="pokemon">
+      <h3 id="navn1"></h3>
+      <img id="img1">
+      <div class="hp-bar">
+        <div id="hp1"></div>
+      </div>
+    </div>
+
+    <div class="pokemon">
+      <h3 id="navn2"></h3>
+      <img id="img2">
+      <div class="hp-bar">
+        <div id="hp2"></div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="resultat"></h2>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
